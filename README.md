@@ -12,7 +12,6 @@
 - Modèle OSI
 - TCP/IP
 - IPv4
-- IPv6
 
 ### Services Réseau
 - DHCP
