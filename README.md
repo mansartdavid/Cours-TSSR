@@ -1,112 +1,316 @@
-TSSR-Knowledge-Base/
-│
-├── README.md
-├── ROADMAP.md
-├── TEMPLATE-TSSR.md
-│
-├── 01-Reseau/
-│   ├── README.md
-│   ├── Modele-OSI.md
-│   ├── TCP-IP.md
-│   ├── IPv4.md
-│   ├── IPv6.md
-│   ├── DHCP.md
-│   ├── DNS.md
-│   ├── VLAN.md
-│   ├── Routage.md
-│   ├── NAT.md
-│   ├── Wi-Fi.md
-│   └── Switching.md
-│
-├── 02-Windows-Server/
-│   ├── README.md
-│   ├── Active-Directory.md
-│   ├── GPO.md
-│   ├── DNS-Windows.md
-│   ├── DHCP-Windows.md
-│   ├── DFS.md
-│   ├── WSUS.md
-│   ├── Hyper-V.md
-│   ├── Serveurs-de-Fichiers.md
-│   └── Partages-NTFS.md
-│
-├── 03-Linux/
-│   ├── README.md
-│   ├── Arborescence.md
-│   ├── Permissions.md
-│   ├── ACL.md
-│   ├── SSH.md
-│   ├── Samba.md
-│   ├── NFS.md
-│   ├── Apache.md
-│   ├── Systemd.md
-│   └── Gestion-Utilisateurs.md
-│
-├── 04-Virtualisation/
-│   ├── README.md
-│   ├── VMware.md
-│   ├── Hyper-V.md
-│   ├── Snapshots.md
-│   ├── Templates.md
-│   ├── vSwitch.md
-│   └── Virtual-Networking.md
-│
-├── 05-Supervision/
-│   ├── README.md
-│   ├── Supervision.md
-│   ├── Centreon.md
-│   ├── PRTG.md
-│   └── Collecte-Logs.md
-│
-├── 06-Sauvegarde/
-│   ├── README.md
-│   ├── Sauvegarde.md
-│   ├── Veeam.md
-│   ├── PRA.md
-│   ├── PCA.md
-│   └── Strategie-3-2-1.md
-│
-├── 07-GLPI/
-│   ├── README.md
-│   ├── Installation.md
-│   ├── Configuration.md
-│   ├── Inventaire.md
-│   ├── Tickets.md
-│   └── Bonnes-Pratiques.md
-│
-├── 08-PowerShell/
-│   ├── README.md
-│   ├── Bases.md
-│   ├── Cmdlets.md
-│   ├── Scripts.md
-│   ├── AD.md
-│   └── Administration.md
-│
-├── 09-Methodologie/
-│   ├── README.md
-│   ├── Diagnostic.md
-│   ├── Documentation.md
-│   ├── Ticketing.md
-│   ├── Procedure-Incident.md
-│   ├── Procedure-Intervention.md
-│   └── Bonnes-Pratiques.md
-│
-├── 10-Laboratoires/
-│   ├── Lab-01-DHCP.md
-│   ├── Lab-02-DNS.md
-│   ├── Lab-03-AD.md
-│   ├── Lab-04-GPO.md
-│   ├── Lab-05-VMware.md
-│   └── Lab-06-GLPI.md
-│
-├── 11-Fiches-Memo/
-│   ├── Ports.md
-│   ├── Services-Windows.md
-│   ├── Commandes-Linux.md
-│   ├── Commandes-Reseau.md
-│   └── Acronymes.md
-│
-└── Assets/
-    ├── Images/
-    ├── Schemas/
-    └── Captures/
+# TSSR Knowledge Base
+
+> Base de connaissances personnelle pour la formation Technicien Supérieur Systèmes et Réseaux (TSSR).
+
+---
+
+# 📚 Plan de Formation
+
+## 01 - Réseau
+
+### Fondamentaux
+- Modèle OSI
+- TCP/IP
+- IPv4
+- IPv6
+
+### Services Réseau
+- DHCP
+- DNS
+
+### Commutation et Routage
+- VLAN
+- Routage
+- NAT
+- Switching
+
+### Réseaux Sans Fil
+- Wi-Fi
+
+---
+
+## 02 - Windows Server
+
+### Active Directory
+- Active Directory
+- GPO
+
+### Services Windows
+- DHCP Windows
+- DNS Windows
+- DFS
+- WSUS
+
+### Virtualisation Microsoft
+- Hyper-V
+
+### Administration
+- Serveur de fichiers
+- Permissions NTFS
+- Gestion des utilisateurs
+- PowerShell
+
+---
+
+## 03 - Linux
+
+### Fondamentaux
+- Arborescence Linux
+- Gestion des utilisateurs
+- Permissions
+- ACL
+
+### Administration Système
+- Systemd
+- SSH
+
+### Services Réseau
+- Samba
+- NFS
+- Apache
+
+---
+
+## 04 - Virtualisation
+
+### Hyperviseurs
+- VMware
+- Hyper-V
+
+### Gestion des Machines Virtuelles
+- Snapshots
+- Templates
+
+### Réseau Virtuel
+- vSwitch
+- Virtual Networking
+
+---
+
+## 05 - Supervision
+
+### Concepts
+- Monitoring
+- Collecte de logs
+- Alertes
+
+### Outils
+- Centreon
+- PRTG
+
+---
+
+## 06 - Sauvegarde
+
+### Principes
+- Stratégie 3-2-1
+- Sauvegarde complète
+- Sauvegarde incrémentielle
+- Sauvegarde différentielle
+
+### Outils
+- Veeam
+
+### Continuité de Service
+- PRA (Plan de Reprise d'Activité)
+- PCA (Plan de Continuité d'Activité)
+
+---
+
+## 07 - GLPI
+
+### Installation
+- Pré-requis
+- Installation
+
+### Administration
+- Inventaire
+- Utilisateurs
+- Groupes
+
+### Support
+- Gestion des tickets
+- Base de connaissances
+
+### Bonnes pratiques
+- Procédures
+- Documentation
+
+---
+
+## 08 - PowerShell
+
+### Bases
+- Cmdlets
+- Variables
+- Pipelines
+
+### Administration
+- Gestion des services
+- Gestion des utilisateurs
+- Gestion réseau
+
+### Scripts
+- Automatisation
+- Maintenance
+- Reporting
+
+---
+
+## 09 - Méthodologie
+
+### Dépannage
+
+- Collecte des informations
+- Identification du problème
+- Analyse
+- Correction
+- Validation
+
+### Documentation
+
+- Procédures
+- Schémas réseau
+- Inventaire
+
+### Gestion de Parc
+
+- Ticketing
+- GLPI
+- Suivi des interventions
+
+### Bonnes Pratiques
+
+- Organisation
+- Sauvegardes
+- Documentation
+- Gestion du changement
+
+---
+
+## 10 - Laboratoires VMware
+
+### Réseau
+- Lab DHCP
+- Lab DNS
+- Lab VLAN
+- Lab Routage
+
+### Windows Server
+- Lab Active Directory
+- Lab GPO
+- Lab DFS
+- Lab Hyper-V
+
+### Linux
+- Lab SSH
+- Lab Samba
+- Lab Apache
+
+### GLPI
+- Installation
+- Inventaire
+- Tickets
+
+---
+
+## 11 - Fiches Mémo
+
+### Réseau
+- Ports TCP/UDP
+- Protocoles
+
+### Windows
+- Services Windows
+- Commandes PowerShell
+
+### Linux
+- Commandes Linux
+- Arborescence
+
+### Général
+- Acronymes TSSR
+- Méthodes de dépannage
+- Checklist d'intervention
+
+---
+
+# 🎯 Objectifs de Maîtrise
+
+## Niveau 1 - Révision Rapide
+
+- Définitions
+- Vocabulaire
+- Points essentiels
+- Schémas simplifiés
+
+---
+
+## Niveau 2 - TSSR Examen
+
+- Théorie
+- Fonctionnement
+- Configuration
+- Commandes
+- Cas pratiques
+- Dépannage
+
+---
+
+## Niveau 3 - Expert Terrain
+
+- Cas réels
+- Diagnostic
+- Bonnes pratiques
+- Erreurs fréquentes
+- Méthodologie d'intervention
+- Retour d'expérience
+
+---
+
+# ✅ Progression
+
+## Réseau
+- [ ] OSI
+- [ ] TCP/IP
+- [ ] IPv4
+- [ ] DHCP
+- [ ] DNS
+- [ ] VLAN
+- [ ] Routage
+
+## Windows Server
+- [ ] Active Directory
+- [ ] GPO
+- [ ] DNS
+- [ ] DHCP
+- [ ] Hyper-V
+
+## Linux
+- [ ] Permissions
+- [ ] SSH
+- [ ] Samba
+- [ ] Apache
+
+## Virtualisation
+- [ ] VMware
+- [ ] Hyper-V
+
+## Supervision
+- [ ] Centreon
+- [ ] PRTG
+
+## Sauvegarde
+- [ ] Veeam
+- [ ] PRA
+- [ ] PCA
+
+## GLPI
+- [ ] Installation
+- [ ] Inventaire
+- [ ] Ticketing
+
+## PowerShell
+- [ ] Bases
+- [ ] Administration
+- [ ] Scripts
