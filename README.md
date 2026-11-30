@@ -9,8 +9,8 @@
 ## 01 - Réseau
 
 ### Fondamentaux
-- Modèle OSI
-- TCP/IP
+- [Modèle OSI](https://github.com/mansartdavid/Cours-TSSR/blob/main/Mod%C3%A8le%20OSI.md)
+- [TCP/IP](https://github.com/mansartdavid/Cours-TSSR/blob/main/TCI%5CIP.md)
 - IPv4
 
 ### Services Réseau
