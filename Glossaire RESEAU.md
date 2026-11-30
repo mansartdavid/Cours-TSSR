@@ -123,7 +123,22 @@
 **Ping** : Outil de test de connectivité réseau.
 
 **Port** : Point d'accès à un service réseau.
+**Port** : Point d'accès à un service réseau permettant à plusieurs applications de communiquer simultanément sur une même machine.
 
+Ports à connaître :
+
+- FTP → TCP 21
+- SSH → TCP 22
+- SMTP → TCP 25
+- DNS → UDP/TCP 53
+- DHCP → UDP 67 (serveur) / UDP 68 (client)
+- HTTP → TCP 80
+- POP3 → TCP 110
+- IMAP → TCP 143
+- HTTPS → TCP 443
+- SMB → TCP 445
+- RDP → TCP 3389
+  
 **Port Access** : Port de switch appartenant à un seul VLAN.
 
 **Port Forwarding** : Redirection de port vers un équipement interne.
