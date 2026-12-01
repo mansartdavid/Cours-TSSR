@@ -1,6 +1,6 @@
 # TSSR Knowledge Base
 
-> Base de connaissances personnelle pour la formation Technicien Supérieur Systèmes et Réseaux (TSSR).
+> Base de connaissances personnelle pour la formation Technicien Supérieur Systèmes et Réseaux (TSSR).  
 [Liste des acronymes à connaitre !](https://github.com/mansartdavid/Cours-TSSR/blob/main/AccronymesTSSR.md)
 ---
 
