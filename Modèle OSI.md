@@ -41,19 +41,7 @@ Le modèle OSI sert principalement à :
 ---
 
 ## Moyen mnémotechnique
-
-De haut en bas :
-
-```text
-Application
-Présentation
-Session
-Transport
-Réseau
-Liaison
-Physique
-```
-
+  
 Phrase :
 
 ```text
