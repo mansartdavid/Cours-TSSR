@@ -1,13 +1,5 @@
 # DNS
 
-> Domaine : Réseau
->
-> Niveau : Débutant → TSSR → Professionnel
->
-> Dernière révision : 30/11/2026
-
----
-
 # 1. Niveau 1 - Révision Rapide
 
 ## Définition
