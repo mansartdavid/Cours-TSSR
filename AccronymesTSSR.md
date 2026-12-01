@@ -51,3 +51,40 @@
 
 - **ITIL** (Information Technology Infrastructure Library) : Ensemble de bonnes pratiques pour la gestion des services IT.
 - **ITSM** (Information Technology Service Management) : Gestion des services informatiques.
+
+# Acronymes Déploiement TSSR
+
+- **PXE** (Preboot eXecution Environment) : Démarrage d'un ordinateur via le réseau.
+- **WDS** (Windows Deployment Services) : Service Microsoft de déploiement Windows par le réseau.
+- **MDT** (Microsoft Deployment Toolkit) : Outil Microsoft d'automatisation du déploiement Windows.
+- **ADK** (Windows Assessment and Deployment Kit) : Suite d'outils pour la création et le déploiement d'images Windows.
+- **WinPE** (Windows Preinstallation Environment) : Version légère de Windows utilisée pour l'installation et le dépannage.
+- **WIM** (Windows Imaging Format) : Format de fichier contenant une image système Windows.
+- **ESD** (Electronic Software Download) : Format compressé d'image Windows.
+- **Sysprep** (System Preparation Tool) : Outil de préparation d'un système avant clonage ou déploiement.
+- **DHCP** (Dynamic Host Configuration Protocol) : Attribue automatiquement les adresses IP nécessaires au démarrage PXE.
+- **DNS** (Domain Name System) : Traduit les noms de domaine en adresses IP.
+- **AD** (Active Directory) : Service d'annuaire Microsoft pour la gestion centralisée.
+- **AD DS** (Active Directory Domain Services) : Service principal d'Active Directory.
+- **DC** (Domain Controller) : Serveur hébergeant Active Directory.
+- **OU** (Organizational Unit) : Conteneur logique d'objets Active Directory.
+- **GPO** (Group Policy Object) : Configuration automatique des postes et utilisateurs.
+- **WSUS** (Windows Server Update Services) : Distribution centralisée des mises à jour Windows.
+- **SCCM** (System Center Configuration Manager) : Solution Microsoft avancée de déploiement et d'administration de parc.
+- **MECM** (Microsoft Endpoint Configuration Manager) : Nouveau nom de SCCM.
+- **Intune** : Solution Cloud Microsoft de gestion des postes et appareils mobiles.
+- **MDM** (Mobile Device Management) : Gestion centralisée des terminaux.
+- **KMS** (Key Management Service) : Activation centralisée des licences Microsoft.
+- **MAK** (Multiple Activation Key) : Clé d'activation multiple Microsoft.
+- **UEFI** (Unified Extensible Firmware Interface) : Remplace le BIOS pour le démarrage moderne.
+- **BIOS** (Basic Input/Output System) : Firmware de démarrage traditionnel.
+- **GPT** (GUID Partition Table) : Format moderne de partitionnement des disques.
+- **MBR** (Master Boot Record) : Ancien format de partitionnement.
+- **TPM** (Trusted Platform Module) : Puce de sécurité utilisée notamment par Windows 11.
+- **VM** (Virtual Machine) : Machine virtuelle utilisée pour les tests et laboratoires.
+- **ESXi** (Hyperviseur VMware) : Hyperviseur de virtualisation VMware.
+- **Hyper-V** : Hyperviseur Microsoft.
+- **VHD** (Virtual Hard Disk) : Disque dur virtuel Microsoft.
+- **VHDX** (Virtual Hard Disk Extended) : Version améliorée du format VHD.
+- **ISO** (International Organization for Standardization) : Image disque utilisée pour l'installation des systèmes d'exploitation.
+- **RDS** (Remote Deployment Services) : Services de déploiement et d'administration à distance.
