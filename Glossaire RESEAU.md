@@ -127,7 +127,8 @@
 
 Ports à connaître :
 
-- FTP → TCP 21
+- FTP → TCP 21  
+- TFTP → TCP 69
 - SSH → TCP 22
 - SMTP → TCP 25
 - DNS → UDP/TCP 53
