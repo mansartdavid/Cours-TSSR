@@ -65,7 +65,7 @@ Physique
 Phrase :
 
 ```text
-Avec Plaisir, Sophie Transporte Régulièrement Les Paquets
+Pour Le Réseau, Tout Se Passe Automatiquement !
 ```
 
 ---
