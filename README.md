@@ -32,7 +32,7 @@
 
 ### Active Directory
 - [Active Directory](https://github.com/mansartdavid/Cours-TSSR/blob/main/AD%20DS.md)
-- GPO
+- [GPO](https://github.com/mansartdavid/Cours-TSSR/blob/main/GPO.md)
 
 ### Services Windows
 - DHCP Windows
