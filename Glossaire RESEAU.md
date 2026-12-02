@@ -127,18 +127,18 @@
 
 Ports à connaître :
 
-- FTP → TCP 21  
-- TFTP → TCP 69
-- SSH → TCP 22
-- SMTP → TCP 25
-- DNS → UDP/TCP 53
-- DHCP → UDP 67 (serveur) / UDP 68 (client)
-- HTTP → TCP 80
-- POP3 → TCP 110
-- IMAP → TCP 143
-- HTTPS → TCP 443
-- SMB → TCP 445
-- RDP → TCP 3389
+ - TP    → TCP 21
+ - SSH    → TCP 22
+ - SMTP   → TCP 25
+ - DNS    → UDP/TCP 53
+ - DHCP   → UDP 67 (serveur) / UDP 68 (client)
+ - TFTP   → UDP 69
+ - HTTP   → TCP 80
+ - POP3   → TCP 110
+ - IMAP   → TCP 143
+ - HTTPS  → TCP 443
+ - SMB    → TCP 445
+ - RDP    → TCP 3389
   
 **Port Access** : Port de switch appartenant à un seul VLAN.
 
