@@ -1,15 +1,5 @@
 # TCP/IP
 
-> Domaine : Réseau
->
-> Niveau : Débutant → TSSR → Professionnel
->
-> Dernière révision : 30/11/2026
-
----
-
-# 1. Niveau 1 - Révision Rapide
-
 ## Définition
 
 TCP/IP (Transmission Control Protocol / Internet Protocol) est la suite de protocoles utilisée par Internet et la majorité des réseaux modernes.
