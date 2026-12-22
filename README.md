@@ -4,7 +4,6 @@
 
 
 [Cheat Sheet Windows !](https://github.com/mansartdavid/Cours-TSSR/blob/main/CheatSheet%20Windows.md)
-  
 [Liste des acronymes à connaitre !](https://github.com/mansartdavid/Cours-TSSR/blob/main/AccronymesTSSR.md)
 ---
 
