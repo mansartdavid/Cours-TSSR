@@ -1,4 +1,4 @@
-# 🖥️ Cheat Sheep Windows 
+# 🖥️ Cheat Sheet Windows 
 
 ## 📁 Navigation
 
