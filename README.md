@@ -3,7 +3,7 @@
 > Base de connaissances personnelle pour la formation Technicien Supérieur Systèmes et Réseaux (TSSR).  
 
 
-[Cheat Sheet Windows !](https://github.com/mansartdavid/Cours-TSSR/blob/main/CheatSheet%20Windows.md)
+[Cheat Sheet Windows !](https://github.com/mansartdavid/Cours-TSSR/blob/main/CheatSheet%20Windows.md)  
 [Liste des acronymes à connaitre !](https://github.com/mansartdavid/Cours-TSSR/blob/main/AccronymesTSSR.md)
 ---
 
