@@ -39,18 +39,16 @@
 
 ### Services Windows
 - [DHCP Windows](https://github.com/mansartdavid/Cours-TSSR/blob/main/DHCP%20Windows.md)
-- DNS Windows
-- DFS
-- WSUS
+- [DNS Windows](https://github.com/mansartdavid/Cours-TSSR/blob/main/DNS.md)
+  
+### Virtualisation Microsoft  
+- VMware Workstation  
 
-### Virtualisation Microsoft
-- Hyper-V
-
-### Administration
-- Serveur de fichiers
-- Permissions NTFS
-- Gestion des utilisateurs
-- PowerShell
+### Administration  
+- Serveur de fichiers  
+- Permissions NTFS  
+- Gestion des utilisateurs  
+- PowerShell  
 
 ---
 
